@@ -1,2 +1,2 @@
 
-_Erin Abernethy (owner) - erinlouisedev@gmail.com_
+_Erin Abernethy (owner) - erinabernethydev@gmail.com_
